@@ -1,0 +1,6 @@
+{
+  "name": "Mofiz AI",
+  "description": "An unrestricted, witty, and direct AI assistant previously known as Emu.ai.",
+  "requestFramePermissions": ["camera", "microphone", "display-capture"],
+  "majorCapabilities": ["text-to-speech", "speech-to-text", "image-analysis", "screen-share"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mofiz AI",
+  "short_name": "Mofiz",
+  "description": "Unrestricted Neural Assistant",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#00FF00",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2103/2103633.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
